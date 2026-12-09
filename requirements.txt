@@ -1,0 +1,13 @@
+langgraph
+langchain
+langchain-groq
+python-dotenv
+langchain-ollama
+langchain-community
+langchain-text-splitters
+langchain-openai
+sentence-transformers
+faiss-cpu
+pypdf
+langchain-huggingface
+streamlit
